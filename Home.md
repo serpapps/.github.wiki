@@ -105,6 +105,7 @@
 
 <summary>AI Apps</summary>
 
-- [ai-voice-cloner](tps://github.com/serpapps/ai-voice-cloner)
+- [ai-voice-cloner](httpstps://github.com/serpapps/ai-voice-cloner)
+
 
 </details>
