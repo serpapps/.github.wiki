@@ -10,3 +10,4 @@
 - [Loom Video Downloader App (Browser Extension for Chrome & Firefox)](https://gist.github.com/devinschumacher/6eb8d933684f867e4db9739f6637cad7)
 - [How to Download Skool Videos Using yt-dlp and a Signed .m3u8 URL](https://gist.github.com/devinschumacher/e662f0ee7cad29ab384ffddf18754653)
 - [How to Download Videos from Whop (Mux Streams)](https://gist.github.com/devinschumacher/c7c8f9e1ca821afcaeccefde131c80c6)
+- [How to Download YouTube Videos](https://gist.github.com/devinschumacher/73bca8b4c4554e0a295be8d175b2ac77)
