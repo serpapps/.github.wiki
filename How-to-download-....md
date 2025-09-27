@@ -5,3 +5,8 @@
 - [How to download Vimeo Videos (streaming via HLS / streamlink)](https://gist.github.com/devinschumacher/8024bc4693d79aef641b2c281e45d6cb)
 - [How to Download Skool Videos (.m3u8?token URL type // HLS Stream)](https://gist.github.com/devinschumacher/4b80eb6bbefebb18594557a210c1980e)
 - [How to Download Loom Videos: A Complete Step-by-Step Guide (With Real Examples & Command Cheatsheet)](https://gist.github.com/devinschumacher/b7be00df9d9809d0ea55663d88dc9d3c)
+# Resources
+- [Loom Video Download Research: Technical Analysis of Stream Patterns, CDNs, and Download Methods](https://github.com/serpapps/loom-video-downloader?tab=contributing-ov-file)
+- [How to Download Loom Videos: A Complete Step-by-Step Guide (With Real Examples & Command Cheatsheet)](https://github.com/serpapps/loom-video-downloader/wiki/How-to-Download-Loom-Videos:-A-Complete-Step%E2%80%90by%E2%80%90Step-Guide-(With-Real-Examples-&-Command-Cheatsheet))
+- [Loom Video Downloader App (Browser Extension for Chrome & Firefox)](https://gist.github.com/devinschumacher/6eb8d933684f867e4db9739f6637cad7)
+- [How to Download Skool Videos Using yt-dlp and a Signed .m3u8 URL](https://gist.github.com/devinschumacher/e662f0ee7cad29ab384ffddf18754653)
