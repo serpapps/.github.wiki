@@ -1,19 +1,6 @@
-# ORG GIST COLLECTIONS
 
-<details>
 
-- [serpcompany](https://github.com/serpcompany/gists)
-- [serp apps](https://github.com/serpapps/gists)
-- [serp downloaders](https://github.com/serpdownloaders/gists)
-- [serp tools](https://github.com/serptools/gists)
-- [serp games](https://github.com/serpgames/gists)
-- [boxing undefeated](https://github.com/boxingundefeated/gists)
-
-</details>
-
-# GIST PROFILES
-
-> These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
+# GIST CONTRIBUTORS
 
 <details>
 
@@ -31,11 +18,7 @@
 
 </details>
 
-# GIST POST HUBS
-
-Link to gist posts that are link hubs (collections of gists)
-
-> These can be done with naked links bc we arent trying to rank them
+# GIST SITEMAPS
 
 <details>
 
@@ -44,8 +27,6 @@ Link to gist posts that are link hubs (collections of gists)
 </details>
 
 # GIST POSTS
-
-> These should be done with anchor text bc the URLs don't add keyword relevance
 
 ## Downloaders
 
