@@ -1,3 +1,4 @@
+<details>
 - [How to Download Skool Videos (.m3u8?token URL type // HLS Stream)](https://gist.github.com/devinschumacher/4b80eb6bbefebb18594557a210c1980e)
 - [How to download Vimeo Videos (streaming via HLS / streamlink)](https://gist.github.com/devinschumacher/8024bc4693d79aef641b2c281e45d6cb)
 - [How to Download Wistia Videos Using Network Requests](https://gist.github.com/devinschumacher/17bd267cac6dd2f85729c3559230fae1)
@@ -12,3 +13,4 @@
 - [How to Download Videos from Whop (Mux Streams)](https://gist.github.com/devinschumacher/c7c8f9e1ca821afcaeccefde131c80c6)
 - [How to Download YouTube Videos](https://gist.github.com/devinschumacher/73bca8b4c4554e0a295be8d175b2ac77)
 - [How to Download Skool Videos with yt-dlp](https://gist.github.com/devinschumacher/9bd2da8c7b01dcc3acc367bb5f85a51f)
+</details>
